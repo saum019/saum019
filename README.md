@@ -3,11 +3,11 @@
 
 > *Source code for the repositories below is kept private, either because they are personal tools, active prototypes, or built on request.*
 
-### **AICreates** `Private` `JavaScript`
-A collection of personal apps and websites designed to streamline everyday tasks and routines.
+### **AICreates** `Private` 
+A collection of complete personal apps and websites designed to streamline everyday tasks and routines.
 * **Purpose:** Personal productivity and day-to-day utilities
 
-### **RuahAI-POC** `Private` `Python`
+### **RuahAI-POC** `Private` 
 Proof-of-concept for **RuahAI**, an AI-powered lifestyle management platform that unifies tasks, calendar, shopping, and journaling into a single intelligent workspace.
 * **Purpose:** Startup prototype & workflow automation
 
