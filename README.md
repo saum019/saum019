@@ -11,7 +11,7 @@ A collection of complete personal apps and websites designed to streamline every
 Proof-of-concept for **RuahAI**, an AI-powered lifestyle management platform that unifies tasks, calendar, shopping, and journaling into a single intelligent workspace.
 * **Purpose:** Startup prototype & workflow automation
 
-### **codekitchen** `Private` `TypeScript`
+### **codekitchen** `Private` 
 A scalable, authenticated job-application tracking platform built and submitted on request for external use.
 * **Purpose:** Custom build submitted on request
 <!---
